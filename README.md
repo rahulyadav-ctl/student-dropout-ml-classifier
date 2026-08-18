@@ -3,7 +3,7 @@
 **BITS Pilani WILP — M.Tech (AIML/DSE) — Machine Learning, Assignment 2**
 
 - **GitHub Repository:** https://github.com/rahulyadav-ctl/student-dropout-ml-classifier
-- **Live Streamlit App:** `<PASTE_YOUR_STREAMLIT_APP_URL_HERE>` (see deployment steps below)
+- **Live Streamlit App:** https://student-dropout-ml-classifier.streamlit.app/
 
 ---
 
